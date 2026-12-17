@@ -1,0 +1,534 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		15E5BC82DF2EED5EA5B8E8BE /* InputMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DBA67A69DBA5A3B1030129A /* InputMonitor.swift */; };
+		17A09909247D46857B406B73 /* SettingsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ADE592B25EBB41920A8B233 /* SettingsStoreTests.swift */; };
+		39C0BBFE7774F08D757B3546 /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09AB4F3175298862CE6834C8 /* Strings.swift */; };
+		55F3E9CDD71364D971E6DA93 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 32B22229EDA45C0F2C2D766D /* Assets.xcassets */; };
+		5F8EDB5EBA7F1C608368CF1A /* profiles.json in Resources */ = {isa = PBXBuildFile; fileRef = 3B094024FC4868A1410B12FC /* profiles.json */; };
+		5FB32726F35EC4BC16A39CC9 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AF2B02624F27AD5535009F7 /* MenuBarView.swift */; };
+		724F4D2993DABBBBF2A9B6CB /* MultitouchHapticBackend.swift in Sources */ = {isa = PBXBuildFile; fileRef = 827F4E81911B35BCD6B6B2C1 /* MultitouchHapticBackend.swift */; };
+		8452270AEF3C7B15801D0139 /* PebbleTouchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC3C0AA19F8187FF9A1B38A3 /* PebbleTouchApp.swift */; };
+		87B526D796AF730EF856952A /* TestPadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CB720DC8A58C7A0DDB2B253 /* TestPadView.swift */; };
+		91FD97AC015DCD6983A5416E /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD83016849051351E615696E /* AppConstants.swift */; };
+		93672415522BFE47681D5CC3 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 019068B0612B128842757F5D /* AppState.swift */; };
+		C191637D0D4430B549414A13 /* HapticEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4CFD53E31BEC46A857E440C /* HapticEngineTests.swift */; };
+		C29EB28F2A5BAB8872D27B70 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C27C8DFBEBE0F29BA0D6E845 /* SettingsStore.swift */; };
+		D60CDF9FD1707000310CE16A /* PermissionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F91C6E5193A72B33B1CD9A /* PermissionService.swift */; };
+		D9D4596BCD43AF2E68F45E9D /* TextureProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BDE8C3A87DFD6B7E9862C1C /* TextureProfile.swift */; };
+		DB67C856AE812FA5F3442ED3 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 138B9BBA82E42D6DC4592B20 /* SettingsView.swift */; };
+		E82E5A573E4E693DFCCF149D /* HapticBackend.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD3D6E60DDD4C033DE2926C /* HapticBackend.swift */; };
+		F003F74B62BB2DFFBF0F90AE /* HapticEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9E156668FA9F8C63991A5A6 /* HapticEngine.swift */; };
+		F9CFCAF45B630C29E415A120 /* SystemHapticBackend.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C06AAEF5EDE49802FBC798D /* SystemHapticBackend.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		348BAAB174FC2D3F69DF5C2E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B8EC0C0A5713E64C979E77B7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 231AE2DB0EFD7BAAD268DB9E;
+			remoteInfo = PebbleTouch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00C3854BF73FDAE1C62983C1 /* PebbleTouch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PebbleTouch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		019068B0612B128842757F5D /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		09AB4F3175298862CE6834C8 /* Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strings.swift; sourceTree = "<group>"; };
+		0BDE8C3A87DFD6B7E9862C1C /* TextureProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextureProfile.swift; sourceTree = "<group>"; };
+		138B9BBA82E42D6DC4592B20 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		32B22229EDA45C0F2C2D766D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3B094024FC4868A1410B12FC /* profiles.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = profiles.json; sourceTree = "<group>"; };
+		3BD3D6E60DDD4C033DE2926C /* HapticBackend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticBackend.swift; sourceTree = "<group>"; };
+		3DBA67A69DBA5A3B1030129A /* InputMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputMonitor.swift; sourceTree = "<group>"; };
+		4ADE592B25EBB41920A8B233 /* SettingsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStoreTests.swift; sourceTree = "<group>"; };
+		4CB720DC8A58C7A0DDB2B253 /* TestPadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestPadView.swift; sourceTree = "<group>"; };
+		7AF2B02624F27AD5535009F7 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		827F4E81911B35BCD6B6B2C1 /* MultitouchHapticBackend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultitouchHapticBackend.swift; sourceTree = "<group>"; };
+		9C06AAEF5EDE49802FBC798D /* SystemHapticBackend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemHapticBackend.swift; sourceTree = "<group>"; };
+		B0F91C6E5193A72B33B1CD9A /* PermissionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionService.swift; sourceTree = "<group>"; };
+		BD83016849051351E615696E /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConstants.swift; sourceTree = "<group>"; };
+		C0758AE69CB9C5BB8FF34E22 /* PebbleTouchTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PebbleTouchTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C27C8DFBEBE0F29BA0D6E845 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		C4CFD53E31BEC46A857E440C /* HapticEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticEngineTests.swift; sourceTree = "<group>"; };
+		DC3C0AA19F8187FF9A1B38A3 /* PebbleTouchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PebbleTouchApp.swift; sourceTree = "<group>"; };
+		F9E156668FA9F8C63991A5A6 /* HapticEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticEngine.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		10C912D5CA8B47C1FDA16E62 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				00C3854BF73FDAE1C62983C1 /* PebbleTouch.app */,
+				C0758AE69CB9C5BB8FF34E22 /* PebbleTouchTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		257F3D488CC2F3B3915D5897 /* Permissions */ = {
+			isa = PBXGroup;
+			children = (
+				B0F91C6E5193A72B33B1CD9A /* PermissionService.swift */,
+			);
+			path = Permissions;
+			sourceTree = "<group>";
+		};
+		3167D67184F3ABAA8FA1E283 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				32B22229EDA45C0F2C2D766D /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		462CE77CB4AFE6E904B2EEED /* PebbleTouch */ = {
+			isa = PBXGroup;
+			children = (
+				4BDFA6651DF746E83BB40053 /* App */,
+				7ECA14FB95EB73761F3831F5 /* Haptics */,
+				FA5C0ADA97F3E1250F887ECE /* Input */,
+				C0E0FAC5F4DFA565FD3CABC3 /* MenuBar */,
+				257F3D488CC2F3B3915D5897 /* Permissions */,
+				E76503F9A51A419CE0500BB0 /* Profiles */,
+				3167D67184F3ABAA8FA1E283 /* Resources */,
+				AA60C79DB92E0752067B38F9 /* Settings */,
+			);
+			path = PebbleTouch;
+			sourceTree = "<group>";
+		};
+		4BDFA6651DF746E83BB40053 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BD83016849051351E615696E /* AppConstants.swift */,
+				019068B0612B128842757F5D /* AppState.swift */,
+				DC3C0AA19F8187FF9A1B38A3 /* PebbleTouchApp.swift */,
+				09AB4F3175298862CE6834C8 /* Strings.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7ECA14FB95EB73761F3831F5 /* Haptics */ = {
+			isa = PBXGroup;
+			children = (
+				3BD3D6E60DDD4C033DE2926C /* HapticBackend.swift */,
+				F9E156668FA9F8C63991A5A6 /* HapticEngine.swift */,
+				827F4E81911B35BCD6B6B2C1 /* MultitouchHapticBackend.swift */,
+				9C06AAEF5EDE49802FBC798D /* SystemHapticBackend.swift */,
+			);
+			path = Haptics;
+			sourceTree = "<group>";
+		};
+		9DE12EB636290814471C3023 = {
+			isa = PBXGroup;
+			children = (
+				462CE77CB4AFE6E904B2EEED /* PebbleTouch */,
+				E4DD667ED0ED2CB73E5B2886 /* PebbleTouchTests */,
+				10C912D5CA8B47C1FDA16E62 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA60C79DB92E0752067B38F9 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				C27C8DFBEBE0F29BA0D6E845 /* SettingsStore.swift */,
+				138B9BBA82E42D6DC4592B20 /* SettingsView.swift */,
+				4CB720DC8A58C7A0DDB2B253 /* TestPadView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		C0E0FAC5F4DFA565FD3CABC3 /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				7AF2B02624F27AD5535009F7 /* MenuBarView.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		E4DD667ED0ED2CB73E5B2886 /* PebbleTouchTests */ = {
+			isa = PBXGroup;
+			children = (
+				C4CFD53E31BEC46A857E440C /* HapticEngineTests.swift */,
+				4ADE592B25EBB41920A8B233 /* SettingsStoreTests.swift */,
+			);
+			path = PebbleTouchTests;
+			sourceTree = "<group>";
+		};
+		E76503F9A51A419CE0500BB0 /* Profiles */ = {
+			isa = PBXGroup;
+			children = (
+				3B094024FC4868A1410B12FC /* profiles.json */,
+				0BDE8C3A87DFD6B7E9862C1C /* TextureProfile.swift */,
+			);
+			path = Profiles;
+			sourceTree = "<group>";
+		};
+		FA5C0ADA97F3E1250F887ECE /* Input */ = {
+			isa = PBXGroup;
+			children = (
+				3DBA67A69DBA5A3B1030129A /* InputMonitor.swift */,
+			);
+			path = Input;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		231AE2DB0EFD7BAAD268DB9E /* PebbleTouch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C5AB328AB8DB895B6DC5B482 /* Build configuration list for PBXNativeTarget "PebbleTouch" */;
+			buildPhases = (
+				93061314665FFE29BEC3A6DB /* Sources */,
+				6556A4E74846A03CAB5A3CEA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PebbleTouch;
+			packageProductDependencies = (
+			);
+			productName = PebbleTouch;
+			productReference = 00C3854BF73FDAE1C62983C1 /* PebbleTouch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		39D1201319D5D0B8D417B9D1 /* PebbleTouchTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AB3B8E0907A3398EB7E15470 /* Build configuration list for PBXNativeTarget "PebbleTouchTests" */;
+			buildPhases = (
+				816643FDC933504B5116C7D0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4F62FB9B42CD4EBE5B07BF5D /* PBXTargetDependency */,
+			);
+			name = PebbleTouchTests;
+			packageProductDependencies = (
+			);
+			productName = PebbleTouchTests;
+			productReference = C0758AE69CB9C5BB8FF34E22 /* PebbleTouchTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B8EC0C0A5713E64C979E77B7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 7800CA557A3BC8B2DE6F9EF4 /* Build configuration list for PBXProject "PebbleTouch" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9DE12EB636290814471C3023;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 10C912D5CA8B47C1FDA16E62 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				231AE2DB0EFD7BAAD268DB9E /* PebbleTouch */,
+				39D1201319D5D0B8D417B9D1 /* PebbleTouchTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6556A4E74846A03CAB5A3CEA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55F3E9CDD71364D971E6DA93 /* Assets.xcassets in Resources */,
+				5F8EDB5EBA7F1C608368CF1A /* profiles.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		816643FDC933504B5116C7D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C191637D0D4430B549414A13 /* HapticEngineTests.swift in Sources */,
+				17A09909247D46857B406B73 /* SettingsStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		93061314665FFE29BEC3A6DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				91FD97AC015DCD6983A5416E /* AppConstants.swift in Sources */,
+				93672415522BFE47681D5CC3 /* AppState.swift in Sources */,
+				E82E5A573E4E693DFCCF149D /* HapticBackend.swift in Sources */,
+				F003F74B62BB2DFFBF0F90AE /* HapticEngine.swift in Sources */,
+				15E5BC82DF2EED5EA5B8E8BE /* InputMonitor.swift in Sources */,
+				5FB32726F35EC4BC16A39CC9 /* MenuBarView.swift in Sources */,
+				724F4D2993DABBBBF2A9B6CB /* MultitouchHapticBackend.swift in Sources */,
+				8452270AEF3C7B15801D0139 /* PebbleTouchApp.swift in Sources */,
+				D60CDF9FD1707000310CE16A /* PermissionService.swift in Sources */,
+				C29EB28F2A5BAB8872D27B70 /* SettingsStore.swift in Sources */,
+				DB67C856AE812FA5F3442ED3 /* SettingsView.swift in Sources */,
+				39C0BBFE7774F08D757B3546 /* Strings.swift in Sources */,
+				F9CFCAF45B630C29E415A120 /* SystemHapticBackend.swift in Sources */,
+				87B526D796AF730EF856952A /* TestPadView.swift in Sources */,
+				D9D4596BCD43AF2E68F45E9D /* TextureProfile.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4F62FB9B42CD4EBE5B07BF5D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 231AE2DB0EFD7BAAD268DB9E /* PebbleTouch */;
+			targetProxy = 348BAAB174FC2D3F69DF5C2E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2E9FBDFA70436A8ED5C9D3E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pebbletouch.PebbleTouchTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PebbleTouch.app/Contents/MacOS/PebbleTouch";
+			};
+			name = Release;
+		};
+		60085FFE00BC3FC667C5A0B9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = PebbleTouch/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pebbletouch.app;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		67B8CB3D052D0E4824234D17 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = PebbleTouch/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pebbletouch.app;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		7F1B06CB86E09772D76A7C25 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A5E0BB80E19D20C6375858F9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		F16A2C1F36095B248785CF7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pebbletouch.PebbleTouchTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PebbleTouch.app/Contents/MacOS/PebbleTouch";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7800CA557A3BC8B2DE6F9EF4 /* Build configuration list for PBXProject "PebbleTouch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5E0BB80E19D20C6375858F9 /* Debug */,
+				7F1B06CB86E09772D76A7C25 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AB3B8E0907A3398EB7E15470 /* Build configuration list for PBXNativeTarget "PebbleTouchTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F16A2C1F36095B248785CF7C /* Debug */,
+				2E9FBDFA70436A8ED5C9D3E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C5AB328AB8DB895B6DC5B482 /* Build configuration list for PBXNativeTarget "PebbleTouch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				67B8CB3D052D0E4824234D17 /* Debug */,
+				60085FFE00BC3FC667C5A0B9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B8EC0C0A5713E64C979E77B7 /* Project object */;
+}

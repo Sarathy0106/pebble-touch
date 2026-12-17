@@ -1,0 +1,130 @@
+[
+  {
+    "id": "fine-sand",
+    "name": "Fine Sand",
+    "subtitle": "Ultra-fine, rapid micro-grain under your fingertips.",
+    "minSpacing": 9,
+    "maxSpacing": 17,
+    "minIntervalMs": 12,
+    "moveMultiplier": 1.0,
+    "scrollMultiplier": 1.35,
+    "includeMomentumScroll": false,
+    "patternWeights": {
+      "generic": 0.30,
+      "alignment": 0.70,
+      "levelChange": 0.00
+    }
+  },
+  {
+    "id": "fine-gravel",
+    "name": "Fine Gravel",
+    "subtitle": "Tight, crisp taps like fine sand and gravel.",
+    "minSpacing": 14,
+    "maxSpacing": 28,
+    "minIntervalMs": 12,
+    "moveMultiplier": 1.0,
+    "scrollMultiplier": 1.3,
+    "includeMomentumScroll": false,
+    "patternWeights": {
+      "generic": 0.15,
+      "alignment": 0.75,
+      "levelChange": 0.10
+    }
+  },
+  {
+    "id": "water-ripples",
+    "name": "Water Ripples",
+    "subtitle": "Soft, fluid pulses that glide even during scroll momentum.",
+    "minSpacing": 22,
+    "maxSpacing": 44,
+    "minIntervalMs": 16,
+    "moveMultiplier": 1.0,
+    "scrollMultiplier": 1.15,
+    "includeMomentumScroll": true,
+    "patternWeights": {
+      "generic": 0.70,
+      "alignment": 0.15,
+      "levelChange": 0.15
+    }
+  },
+  {
+    "id": "raindrops",
+    "name": "Raindrops",
+    "subtitle": "Sparse, unpredictable light droplets across glass.",
+    "minSpacing": 35,
+    "maxSpacing": 125,
+    "minIntervalMs": 22,
+    "moveMultiplier": 1.0,
+    "scrollMultiplier": 1.2,
+    "includeMomentumScroll": true,
+    "patternWeights": {
+      "generic": 0.25,
+      "alignment": 0.65,
+      "levelChange": 0.10
+    }
+  },
+  {
+    "id": "wood-grain",
+    "name": "Wood Grain",
+    "subtitle": "Gentle, organic ridges like brushed timber.",
+    "minSpacing": 18,
+    "maxSpacing": 32,
+    "minIntervalMs": 14,
+    "moveMultiplier": 1.0,
+    "scrollMultiplier": 1.25,
+    "includeMomentumScroll": false,
+    "patternWeights": {
+      "generic": 0.10,
+      "alignment": 0.55,
+      "levelChange": 0.35
+    }
+  },
+  {
+    "id": "river-pebbles",
+    "name": "River Pebbles",
+    "subtitle": "Balanced, organic spacing with varied tactile feel.",
+    "minSpacing": 28,
+    "maxSpacing": 58,
+    "minIntervalMs": 14,
+    "moveMultiplier": 1.0,
+    "scrollMultiplier": 1.2,
+    "includeMomentumScroll": false,
+    "patternWeights": {
+      "generic": 0.40,
+      "alignment": 0.35,
+      "levelChange": 0.25
+    }
+  },
+  {
+    "id": "cobblestone",
+    "name": "Cobblestone",
+    "subtitle": "Chunky, uneven street stones with firm transitions.",
+    "minSpacing": 45,
+    "maxSpacing": 85,
+    "minIntervalMs": 16,
+    "moveMultiplier": 1.0,
+    "scrollMultiplier": 1.15,
+    "includeMomentumScroll": false,
+    "patternWeights": {
+      "generic": 0.45,
+      "alignment": 0.10,
+      "levelChange": 0.45
+    }
+  },
+  {
+    "id": "large-stones",
+    "name": "Large Stones",
+    "subtitle": "Wide, deliberate bumps like stepping over smooth stones.",
+    "minSpacing": 60,
+    "maxSpacing": 115,
+    "minIntervalMs": 18,
+    "moveMultiplier": 1.0,
+    "scrollMultiplier": 1.1,
+    "includeMomentumScroll": false,
+    "patternWeights": {
+      "generic": 0.70,
+      "alignment": 0.05,
+      "levelChange": 0.25
+    }
+  }
+]
